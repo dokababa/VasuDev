@@ -1,0 +1,10 @@
+fastapi>=0.111.0,<0.116
+uvicorn>=0.29.0
+groq>=0.9.0
+supabase>=2.7.0
+httpx>=0.26,<0.28
+python-dotenv>=1.0.1
+pydantic>=2.7.0,<3
+aiohttp>=3.9.5
+cachetools>=5.3.3
+apscheduler>=3.10.4
